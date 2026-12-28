@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NSMQ Arena</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #071629;
+  color: white;
+}
+
+header {
+  padding: 25px 20px;
+  background: #102c4c;
+}
+
+header h1 {
+  color: #ffd700;
+  margin-bottom: 5px;
+}
+
+.container {
+  padding: 20px;
+}
+
+.welcome {
+  background: #164b73;
+  padding: 22px;
+  border-radius: 15px;
+}
+
+h2 {
+  color: #ffd700;
+}
+
+.subject {
+  background: #102c4c;
+  padding: 20px;
+  margin: 14px 0;
+  border-radius: 12px;
+}
+
+button {
+  background: #ffd700;
+  color: #071629;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🏆 NSMQ ARENA</h1>
+  <p>Think Fast. Learn More. Become a Champion.</p>
+</header>
+
+<div class="container">
+
+  <div class="welcome">
+    <h2>Welcome to the Arena!</h2>
+    <p>Train your brain and prepare for the National Science and Maths Quiz.</p>
+    <button onclick="startQuiz()">Start Practice</button>
+  </div>
+
+  <h2>Choose Your Challenge</h2>
+
+  <div class="subject">
+    <h3>🧮 Mental Mathematics</h3>
+    <p>Improve your speed and accuracy.</p>
+    <button onclick="startQuiz()">Practice Now</button>
+  </div>
+
+  <div class="subject">
+    <h3>⚡ Physics</h3>
+    <p>Challenge your scientific thinking.</p>
+    <button onclick="startQuiz()">Practice Now</button>
+  </div>
+
+  <div class="subject">
+    <h3>🧪 Chemistry</h3>
+    <p>Master chemical concepts.</p>
+    <button onclick="startQuiz()">Practice Now</button>
+  </div>
+
+  <div class="subject">
+    <h3>🧬 Biology</h3>
+    <p>Explore the world of living things.</p>
+    <button onclick="startQuiz()">Practice Now</button>
+  </div>
+
+  <div id="quiz"></div>
+
+</div>
+
+<footer>
+  NSMQ Arena © 2026
+  <p>Built for future champions.</p>
+</footer>
+
+<script>
+function startQuiz() {
+  document.getElementById("quiz").innerHTML =
+  "<div class='subject'><h2>Your First Challenge!</h2>" +
+  "<p>What is 25 × 12?</p>" +
+  "<p>Try solving it mentally!</p></div>";
+
+  document.getElementById("quiz").scrollIntoView();
+}
+</script>
+
+</body>
+</html>
