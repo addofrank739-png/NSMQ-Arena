@@ -1,132 +1,24 @@
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NSMQ Arena</title>
-
-<style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #071629;
-  color: white;
-}
-
-header {
-  padding: 25px 20px;
-  background: #102c4c;
-}
-
-header h1 {
-  color: #ffd700;
-  margin-bottom: 5px;
-}
-
-.container {
-  padding: 20px;
-}
-
-.welcome {
-  background: #164b73;
-  padding: 22px;
-  border-radius: 15px;
-}
-
-h2 {
-  color: #ffd700;
-}
-
-.subject {
-  background: #102c4c;
-  padding: 20px;
-  margin: 14px 0;
-  border-radius: 12px;
-}
-
-button {
-  background: #ffd700;
-  color: #071629;
-  border: none;
-  padding: 12px 20px;
-  border-radius: 8px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #aaa;
-}
-</style>
-</head>
-
-<body>
-
-<header>
-  <h1>🏆 NSMQ ARENA</h1>
-  <p>Think Fast. Learn More. Become a Champion.</p>
-</header>
-
-<div class="container">
-
-  <div class="welcome">
-    <h2>Welcome to the Arena!</h2>
-    <p>Train your brain and prepare for the National Science and Maths Quiz.</p>
-    <button onclick="startQuiz()">Start Practice</button>
-  </div>
-
-  <h2>Choose Your Challenge</h2>
-
-  <div class="subject">
-    <h3>🧮 Mental Mathematics</h3>
-    <p>Improve your speed and accuracy.</p>
-    <button onclick="startQuiz()">Practice Now</button>
-  </div>
-
-  <div class="subject">
-    <h3>⚡ Physics</h3>
-    <p>Challenge your scientific thinking.</p>
-    <button onclick="startQuiz()">Practice Now</button>
-  </div>
-
-  <div class="subject">
-    <h3>🧪 Chemistry</h3>
-    <p>Master chemical concepts.</p>
-    <button onclick="startQuiz()">Practice Now</button>
-  </div>
-
-  <div class="subject">
-    <h3>🧬 Biology</h3>
-    <p>Explore the world of living things.</p>
-    <button onclick="startQuiz()">Practice Now</button>
-  </div>
-
-  <div id="quiz"></div>
-
-</div>
-
-<footer>
-  NSMQ Arena © 2026
-  <p>Built for future champions.</p>
-</footer>
-
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071326"><title>NSMQ Arena</title><style>
+:root{--bg:#071326;--card:#112440;--line:#28415f;--blue:#238bff;--cyan:#42d8ff;--muted:#a2b2c8}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#174477,transparent 32%),var(--bg);color:#f5f8ff;font:15px system-ui,Arial;padding-bottom:85px}header,main{max-width:720px;margin:auto}header{padding:18px;display:flex;justify-content:space-between;align-items:center}.brand{font-weight:900;letter-spacing:1px}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px}.mark{display:inline-grid;place-items:center;background:#1977dc;border-radius:12px;width:38px;height:38px;margin-right:8px}main{padding:8px 16px}.page{display:none}.page.active{display:block}.hero{padding:24px;border-radius:22px;background:linear-gradient(120deg,#174c85,#102b4e);border:1px solid #3977ad}.eyebrow{font-size:10px;letter-spacing:1.5px;color:var(--cyan);font-weight:800;text-transform:uppercase}h1{font-size:28px;line-height:1.15;margin:10px 0}p{color:#b8c8dc;line-height:1.5;font-size:13px}.primary{background:linear-gradient(90deg,#1475e8,#27aaff);border:0;border-radius:11px;color:white;font-weight:800;padding:12px 16px}.heading{display:flex;justify-content:space-between;align-items:center;margin:24px 2px 12px}.heading h2{font-size:17px;margin:0}.link{background:none;border:0;color:var(--cyan)}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.tile,.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px}.tile b{display:block;margin:8px 0 3px}.tile small,.muted{color:var(--muted);font-size:11px}.emoji{font-size:23px}.rounds{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.round{background:#0e2039;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:12px}.round small{display:block;color:var(--muted);margin-top:4px}.bank{background:linear-gradient(120deg,#183553,#101e35);border:1px solid #3a5c7e;border-radius:17px;padding:16px}.pill{display:inline-block;background:#25476a;border-radius:20px;padding:5px 9px;font-size:10px;color:#d5efff}.ad{border:1px dashed #526780;border-radius:12px;text-align:center;padding:14px;color:#8ea2bd;font-size:10px;margin-top:18px}.feature{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);padding:13px;border-radius:14px;margin:9px 0}.feature small{display:block;color:var(--muted);font-size:11px;margin-top:4px}.feature .emoji{width:38px;text-align:center}.field{width:100%;padding:12px;background:#08172b;color:white;border:1px solid var(--line);border-radius:10px}.timer{color:#ffd16a;font-size:28px;font-weight:900}.nav{position:fixed;bottom:0;left:0;right:0;background:#09172af2;border-top:1px solid var(--line);display:flex;justify-content:center}.navin{width:min(720px,100%);display:grid;grid-template-columns:repeat(5,1fr);padding:8px}.nav button{border:0;background:none;color:#91a4bf;border-radius:10px;padding:7px 1px;font-size:10px}.nav button span{display:block;font-size:18px;margin-bottom:3px}.nav button.active{background:#173d67;color:white}@media(min-width:560px){.grid{grid-template-columns:repeat(4,1fr)}.rounds{grid-template-columns:repeat(5,1fr)}}
+</style></head><body>
+<header><div class="brand"><span class="mark">⚡</span>NSMQ ARENA<small>TRAIN • THINK • CONQUER</small></div><button class="primary" onclick="go('profile')">Profile</button></header>
+<main>
+<section class="page active" id="home"><div class="hero"><div class="eyebrow">Your championship journey starts here</div><h1>Think fast. Learn more. Become a champion.</h1><p>Build your science and mathematics skills, sharpen your speed and prepare for the Arena.</p><button class="primary" onclick="go('arena')">Enter the Arena →</button></div>
+<div class="heading"><h2>Explore & Learn</h2><button class="link" onclick="go('learn')">View all</button></div><div class="grid"><div class="tile" onclick="go('learn')"><div class="emoji">🧬</div><b>Biology</b><small>Life and organisms</small></div><div class="tile" onclick="go('learn')"><div class="emoji">🧪</div><b>Chemistry</b><small>Matter and reactions</small></div><div class="tile" onclick="go('learn')"><div class="emoji">⚛️</div><b>Physics</b><small>Energy and motion</small></div><div class="tile" onclick="go('learn')"><div class="emoji">🧮</div><b>Mathematics</b><small>Numbers and logic</small></div></div>
+<div class="heading"><h2>Five competition rounds</h2><span class="muted">Train for each one</span></div><div class="rounds"><div class="round">01 · Fundamental<small>Build your basics</small></div><div class="round">02 · Speed Race<small>Think quickly</small></div><div class="round">03 · Problem of the Day<small>Solve the challenge</small></div><div class="round">04 · True or False<small>Test your facts</small></div><div class="round">05 · Riddles<small>Use your logic</small></div></div>
+<div class="heading"><h2>Past Questions Bank</h2><span class="pill">Premium downloads</span></div><div class="bank"><div class="eyebrow">Prepare with purpose</div><h3>Past questions. Better preparation.</h3><p>Browse study packs and sample previews. Paid downloads require licensed content and secure payment verification.</p><button class="primary" onclick="go('bank')">Explore bank →</button></div>
+<div class="heading"><h2>Your progress</h2><span class="muted">Saved on this device</span></div><div class="card"><b id="progressTitle">Getting started</b><p id="progressText">Complete a practice question to begin tracking.</p></div><div class="ad"><b>ADVERTISEMENT SPACE</b><br>Sponsored learning content may appear here.</div></section>
+<section class="page" id="learn"><h1>Learn & revise</h1><p>Choose a subject to explore.</p><div id="subjects"></div><div class="card"><b>Quick Reference</b><p>Formula sheets and key facts will be added here.</p></div></section>
+<section class="page" id="arena"><h1>The Arena</h1><p>Choose a round and train like a contestant.</p><div id="roundList"></div></section>
+<section class="page" id="practice"><h1>Quick Practice</h1><p>One question at a time. You answer before seeing the explanation.</p><div class="card"><div class="eyebrow">Mental mathematics</div><div class="timer" id="timer">30</div><h2 id="question">What is 25 × 12?</h2><input class="field" id="answer" placeholder="Type your answer"><p id="feedback" aria-live="polite"></p><button class="primary" onclick="check()">Submit answer</button> <button class="link" onclick="next()">Next question</button></div></section>
+<section class="page" id="bank"><h1>Past Questions Bank</h1><p>Catalogue preview. Downloads will be activated when licensed materials and secure payments are ready.</p><div class="bank"><span class="pill">Preview planned</span><h3>Mathematics packs</h3><p>Topic-based revision and practice sets.</p></div><div class="bank" style="margin-top:10px"><span class="pill">Preview planned</span><h3>Science packs</h3><p>Biology, Chemistry and Physics revision sets.</p></div></section>
+<section class="page" id="profile"><h1>Your profile</h1><div class="card"><div class="emoji">🎓</div><h2>Arena Student</h2><p>Your learning journey on this device.</p><b id="score">0 correct answers</b></div></section>
+</main><nav class="nav"><div class="navin"><button class="active" data-id="home" onclick="go('home')"><span>⌂</span>Home</button><button data-id="learn" onclick="go('learn')"><span>📚</span>Notes</button><button data-id="arena" onclick="go('arena')"><span>🏆</span>Arena</button><button data-id="practice" onclick="go('practice')"><span>⚡</span>Practice</button><button data-id="profile" onclick="go('profile')"><span>👤</span>Profile</button></div></nav>
 <script>
-function startQuiz() {
-  document.getElementById("quiz").innerHTML =
-  "<div class='subject'><h2>Your First Challenge!</h2>" +
-  "<p>What is 25 × 12?</p>" +
-  "<p>Try solving it mentally!</p></div>";
-
-  document.getElementById("quiz").scrollIntoView();
-}
-</script>
-
-</body>
-</html>
+const subjects=[['🧬','Biology','Cells, genetics, ecology and human systems'],['🧪','Chemistry','Atoms, bonding, reactions and calculations'],['⚛️','Physics','Motion, electricity, waves and energy'],['🧮','Mathematics','Algebra, geometry and mental maths']];const rounds=['Fundamental','Speed Race','Problem of the Day','True or False','Riddles'];const qs=[['What is 25 × 12?','300'],['What is 15 × 8?','120'],['What is 144 ÷ 12?','12'],['What is 35 × 4?','140']];let q=0,t=30,clock=null,attempts=0,correct=0;
+function go(id){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===id));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.id===id));if(clock){clearInterval(clock);clock=null}if(id==='practice')start();if(id==='profile')document.getElementById('score').textContent=correct+' correct answers';window.scrollTo(0,0)}
+function start(){if(clock)clearInterval(clock);t=30;document.getElementById('timer').textContent=t;clock=setInterval(()=>{t--;document.getElementById('timer').textContent=t;if(t<=0){clearInterval(clock);clock=null;document.getElementById('feedback').textContent='Time is up. Move to the next question when ready.'}},1000)}
+function check(){let a=document.getElementById('answer').value.trim();if(!a)return;attempts++;if(a===qs[q][1]){correct++;document.getElementById('feedback').textContent='Correct! Well done.'}else document.getElementById('feedback').textContent='Not quite. Try again or move to the next question.';localStorage.setItem('nsmqProgress',JSON.stringify({attempts:attempts,correct:correct}));document.getElementById('progressTitle').textContent='Practice in progress';document.getElementById('progressText').textContent=correct+' correct out of '+attempts+' attempts.'}
+function next(){q=(q+1)%qs.length;document.getElementById('question').textContent=qs[q][0];document.getElementById('answer').value='';document.getElementById('feedback').textContent='';start()}
+document.getElementById('subjects').innerHTML=subjects.map(s=>'<div class="feature"><span class="emoji">'+s[0]+'</span><div><b>'+s[1]+'</b><small>'+s[2]+'</small></div></div>').join('');document.getElementById('roundList').innerHTML=rounds.map((r,i)=>'<div class="feature"><span class="emoji">'+['🎯','⚡','🧠','✔️','💡'][i]+'</span><b>'+r+'</b></div>').join('');let saved=JSON.parse(localStorage.getItem('nsmqProgress')||'null');if(saved){attempts=saved.attempts;correct=saved.correct;document.getElementById('progressTitle').textContent='Practice in progress';document.getElementById('progressText').textContent=correct+' correct out of '+attempts+' attempts.'}
+</script></body></html>
