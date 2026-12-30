@@ -75,7 +75,7 @@ Biology:[
 {q:'State the term for the maintenance of a constant internal environment in an organism.',a:'homeostasis'},
 {q:'Which part of the nephron is chiefly responsible for ultrafiltration of blood?',a:'glomerulus'}
 ]};
-let currentSubject='Mathematics',qIndex=0,seconds=30,timerId=null,attempts=0,correct=0,points=0,answered=false;
+let currentSubject='Mathematics',qIndex=0,seconds=30,timerId=null,attempts=0,correct=0,points=0,answered=false,questionStarted=false;
 function go(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(timerId){clearInterval(timerId);timerId=null}if(id==='profile')renderStats();if(id==='notes')renderNotes();if(id==='quiz')document.getElementById('mySchool').textContent=(loadProfile().school||'Your school');window.scrollTo({top:0,behavior:'smooth'})}
 function notify(msg){let n=document.getElementById('noticeBox');if(!n){n=document.createElement('div');n.id='noticeBox';n.className='notice';document.querySelector('main').prepend(n)}n.textContent=msg;setTimeout(()=>n.remove(),3200)}
 function openSubject(subject){notify(subject+' topic library is being prepared with verified SHS learning content.')}
